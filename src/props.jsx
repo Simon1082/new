@@ -1,0 +1,1 @@
+//Props are used to pass data from one component to another (parent → child).
